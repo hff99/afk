@@ -1,3 +1,4 @@
+
 {
   "name": "discord-24-7-music-bot",
   "version": "1.0.0",
@@ -12,7 +13,7 @@
   "dependencies": {
     "@discord-player/extractor": "4.5.1",
     "discord-player": "6.7.1",
-    "discord-player-youtubei": "1.4.6",
+    "discord-player-youtubei": "latest",
     "discord.js": "14.18.0",
     "dotenv": "16.4.7"
   }
