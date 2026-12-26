@@ -7,7 +7,7 @@ const {
   EmbedBuilder
 } = require("discord.js");
 const { Player } = require("discord-player");
-const { YoutubeiExtractor } = require("@discord-player/extractor");
+const { YoutubeiExtractor } = require("discord-player-youtubei");
 const fs = require("node:fs");
 const path = require("node:path");
 
