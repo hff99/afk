@@ -213,4 +213,7 @@ client.on("messageCreate", async (message) => {
 });
 
 loadState();
-client.login(TOKEN);
+
+client.login(TOKEN).catch((error) => {
+  console.error("Discord login error:", error);
+});
