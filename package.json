@@ -2,7 +2,7 @@
 {
   "name": "discord-24-7-music-bot",
   "version": "1.0.0",
-  "description": "Discord music bot with Arabic one-letter commands and persistent voice connection",
+  "description": "Arabic Discord 24/7 Music Bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
@@ -17,7 +17,7 @@
     "dotenv": "16.4.7",
     "simple-ytdl-core": "latest",
     "bgutils-js": "^4.0.0",
-    "googlevideo": "^5.0.0",
+    "googlevideo": "^4.0.0",
     "@snazzah/davey": "latest",
     "libsodium-wrappers": "latest"
   }
